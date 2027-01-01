@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://mailcraft-website.pages.dev/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://mailcraft-website.pages.dev/services/business-gmail-setup</loc>
+  </url>
+  <url>
+    <loc>https://mailcraft-website.pages.dev/services/google-workspace-services</loc>
+  </url>
+  <url>
+    <loc>https://mailcraft-website.pages.dev/services/custom-domain-email-setup</loc>
+  </url>
+  <url>
+    <loc>https://mailcraft-website.pages.dev/services/email-migration</loc>
+  </url>
+  <url>
+    <loc>https://mailcraft-website.pages.dev/services/spf-dkim-dmarc-setup</loc>
+  </url>
+  <url>
+    <loc>https://mailcraft-website.pages.dev/services/email-security</loc>
+  </url>
+  <url>
+    <loc>https://mailcraft-website.pages.dev/services/email-deliverability-support</loc>
+  </url>
+</urlset>
