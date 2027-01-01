@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-mail-blue: #1a73e8;
+  --color-mail-blue-dark: #1557b0;
+  --color-mail-blue-soft: #edf2fc;
+  --color-mail-blue-tint: #d3e3fd;
+  --color-mail-red: #d93025;
+  --color-mail-red-soft: #fce8e6;
+  --color-mail-green: #188038;
+  --color-mail-green-soft: #e6f4ea;
+  --color-mail-amber: #e37400;
+  --color-mail-amber-soft: #fef7e0;
+  --color-mail-surface: #f6f8fc;
+  --color-mail-border: #e0e5ec;
+  --color-mail-ink: #202124;
+  --color-mail-muted: #5f6368;
+  --color-whatsapp: #128c7e;
+  --color-whatsapp-hover: #0f766a;
+  --color-telegram: #229ed9;
+  --color-telegram-hover: #1b87ba;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-mail-ink);
+    background-color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-mail-blue);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
