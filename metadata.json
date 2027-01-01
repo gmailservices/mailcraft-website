@@ -1,0 +1,6 @@
+{
+  "name": "MailCraft — Gmail & Business Email Services",
+  "description": "Professional Gmail setup, custom domain Google Workspace migration, account recovery, deliverability tuning, and direct WhatsApp and Telegram support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
